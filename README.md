@@ -36,4 +36,4 @@ Ctrl / Cmd + Enter	Insert Page Break
 
 📄 License
 
-Released under the  License — free to use, modify, fork, and distribute forever.
+Released under the GPL - 3.0 License — free to use, modify, fork, and distribute forever.
