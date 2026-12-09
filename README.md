@@ -37,3 +37,6 @@ Ctrl / Cmd + Enter	Insert Page Break
 📄 License
 
 Released under the GPL - 3.0 License — free to use, modify, fork, and distribute forever.
+
+(Small commentary :)
+(Thank me later for not paying 70€ yearly for some stupid text document maker like those big greedy tech companies)
