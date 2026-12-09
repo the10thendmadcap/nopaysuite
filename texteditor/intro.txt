@@ -1,2 +1,3 @@
-here is the word-text editor, this is created by qwen code
-hope you will enjoy not paying for a stupid document suite :)
+Here is the word-text editor, this is created by qwen coder, an free ai from alibaba ai
+Hope you will enjoy not paying for a stupid document suite and finally using a modern less buggy one :) (thank me later)
+(god damn, greedy companies i swear, paying 70 euros yearly for himself or paying 264 as a company for a damn text editor ! No wonders why everybody is switching to Linux or mac, whatever...)
